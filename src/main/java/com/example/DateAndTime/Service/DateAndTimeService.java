@@ -13,7 +13,7 @@ public class DateAndTimeService {
 	@Autowired
 	DateAndTimeRepository dateAndTimeRepository;
 	
-	public ResponseEntity<?> saveDateAndTime(DateAndTime dateAndTime) {
+	public ResponseEntity<?> saveDate(DateAndTime dateAndTime) {
 		
 		dateAndTimeRepository.save(dateAndTime);
 		

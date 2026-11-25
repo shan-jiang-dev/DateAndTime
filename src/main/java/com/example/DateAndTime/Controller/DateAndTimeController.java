@@ -23,7 +23,7 @@ public class DateAndTimeController {
 	@PostMapping("/createdateandtime")
 	public ResponseEntity<?> saveDateAndTime(@RequestBody DateAndTime dateAndTime) {
 		
-		return dateAndTimeService.saveDateAndTime(dateAndTime);
+		return dateAndTimeService.saveDate(dateAndTime);
 		
 	}
 
