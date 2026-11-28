@@ -6,4 +6,16 @@ import com.example.DateAndTime.Entity.DateAndTime;
 
 public interface DateAndTimeRepository extends JpaRepository<DateAndTime, Long>{
 
+	
+//	save(entity)
+//	saveAll(entities)
+//	findById(id)
+//	findAll()
+//	findAllById(ids)
+//	existsById(id)
+//	count()
+//	deleteById(id)
+//	delete(entity)
+//	deleteAll()
+//	deleteAll(entities)
 }

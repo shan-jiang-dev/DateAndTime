@@ -23,6 +23,8 @@ public class DateAndTimeController {
 	@PostMapping("/createdateandtime")
 	public ResponseEntity<?> saveDateAndTime(@RequestBody DateAndTime dateAndTime) {
 		
+		dateAndTime.getLocalDateTime().getDayOfWeek();
+		//System.out.println(dateAndTime.getLocalDate());
 		return dateAndTimeService.saveDate(dateAndTime);
 		
 	}
